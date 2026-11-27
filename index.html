@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="具身智能商业化观察，围绕工位、客户和验证证据的交互式研究案例。">
+  <meta name="theme-color" content="#f1f5f7">
+  <title>具身智能商业化观察</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/research-data.js" defer></script>
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到研究内容</a>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#overview"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>具身智能<span class="brand-sub">行业研究工作台</span></span></a>
+    <nav aria-label="研究目录" id="section-nav">
+      <a href="#overview"><span class="nav-icon" aria-hidden="true">▦</span>研究总览</a>
+      <a href="#market"><span class="nav-icon" aria-hidden="true">▥</span>市场与口径</a>
+      <a href="#scenes"><span class="nav-icon" aria-hidden="true">◈</span>客户与场景</a>
+      <a href="#companies"><span class="nav-icon" aria-hidden="true">▤</span>产业链与企业</a>
+      <a href="#entry"><span class="nav-icon" aria-hidden="true">⊞</span>市场进入方案</a>
+      <a href="#calculator"><span class="nav-icon" aria-hidden="true">⊟</span>回本测算</a>
+      <a href="#evidence"><span class="nav-icon" aria-hidden="true">▧</span>证据与验证</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span class="sidebar-foot-title">材料日期</span>
+      <span>原报告基准日 <time datetime="2026-11-15">2026-11-15</time></span>
+      <span>网页整理日期 <time datetime="2026-11-27">2026-11-27</time></span>
+    </div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <button type="button" class="button quiet mobile-toggle" id="menu-button" aria-expanded="false" aria-controls="section-nav">目录</button>
+      <div class="breadcrumb"><span>行业研究</span><span class="crumb-divider" aria-hidden="true">/</span><span id="active-section">研究总览</span></div>
+      <button type="button" class="button slim" data-start>开始演示</button>
+    </header>
+    <div class="demo-bar" id="demo-bar" hidden>
+      <div class="demo-caption"><span id="demo-position"></span><strong id="demo-title"></strong></div>
+      <progress id="demo-progress" max="6" value="1" aria-label="演示进度"></progress>
+      <div class="demo-controls">
+        <button type="button" class="button quiet" id="demo-prev">上一步</button>
+        <button type="button" class="button primary" id="demo-next">下一步</button>
+        <button type="button" class="button quiet" id="demo-exit">退出</button>
+      </div>
+    </div>
+    <main id="main" class="main" tabindex="-1">
+      <section id="overview" class="section overview" aria-labelledby="overview-title">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="hero-label">市场机会、竞争格局与进入路径</p>
+            <h1 id="overview-title">具身智能<br>商业化观察</h1>
+            <p class="hero-question">哪些场景与产业链环节，<br class="desktop-break">更值得优先开展商业验证？</p>
+            <div class="hero-actions">
+              <button type="button" class="button hero-start" data-start><span aria-hidden="true" class="play"></span>开始演示</button>
+              <a class="button hero-secondary" href="#evidence">查看证据</a>
+            </div>
+            <div class="hero-dates"><span>原报告基准日 <time datetime="2026-11-15">2026-11-15</time></span><span>网页整理日期 <time datetime="2026-11-27">2026-11-27</time></span></div>
+          </div>
+          <div class="hero-signal">
+            <div class="signal-heading"><span class="signal-dot" aria-hidden="true"></span><span>一手案例</span></div>
+            <div class="signal-case">
+              <span class="signal-company">BMW <small>车身车间</small></span>
+              <strong>1,250 <small>小时</small></strong>
+              <p>Figure 02 在 2025 年工位试点的累计运行时长</p>
+              <button type="button" class="evidence-link" data-evidence="E11">查看 BMW 披露</button>
+            </div>
+            <div class="signal-case second-case">
+              <span class="signal-company">GXO <small>仓储物流</small></span>
+              <strong>多年服务协议</strong>
+              <p>仓内试点后于 2024 年公布机器人即服务协议</p>
+              <button type="button" class="evidence-link" data-evidence="E12">查看 GXO 公告</button>
+            </div>
+          </div>
+        </div>
+        <div class="section-head overview-head">
+          <div><h2>阶段性判断</h2><p>基于行业商业尽调材料的交互研究案例</p></div>
+        </div>
+        <div id="judgments" class="judgment-grid"></div>
+        <div class="overview-next"><span>先厘清市场数字的边界，再比较工位需求和供应商。</span><a href="#market">市场与口径</a></div>
+      </section>
+
+      <section id="market" class="section" aria-labelledby="market-title">
+        <div class="section-head"><div><span class="section-source">原报告第 6–10 页</span><h2 id="market-title">市场与口径</h2><p>先对齐对象、地区、期间和单位，再谈市场空间。</p></div></div>
+        <div class="definition-grid">
+          <article class="panel"><h3>具身智能</h3><p>系统通过物理载体观察环境、做出决策并执行动作。载体可以是机械臂、四足、轮式或人形。</p></article>
+          <article class="panel"><h3>智能机器人</h3><p>把感知、控制和任务执行组合成设备。工业、专业服务、医疗等统计通常按用途区分。</p></article>
+          <article class="panel"><h3>人形机器人</h3><p>类人的身体结构支持在人类环境中作业。IFR 问卷允许腿或轮作为移动方式。</p><div id="definition-refs" class="refs"></div></article>
+        </div>
+        <div class="panel table-panel">
+          <h3>机构口径对照</h3>
+          <div class="filters" id="market-filters"></div>
+          <p class="result-status" id="market-count" aria-live="polite"></p>
+          <div class="table-scroll" role="region" tabindex="0" aria-label="机构数据表，必要时可横向滚动">
+            <table><thead><tr><th scope="col">机构</th><th scope="col">统计对象</th><th scope="col">地区</th><th scope="col">期间</th><th scope="col">数值</th><th scope="col">单位</th><th scope="col">发布日</th><th scope="col">数据属性</th><th scope="col">核验状态</th></tr></thead><tbody id="market-rows"></tbody></table>
+          </div>
+        </div>
+        <div class="callout"><h3>从工位推算可服务市场</h3><p>从目标客户数、满足节拍与安全要求的工位数、采购意愿和可承受的交付价格开始。制造业就业人数只提供宏观背景。中标主体占比、开机率和复购率分别记录，并按客户批次跟踪后续需求。</p><div class="refs" id="market-method-refs"></div></div>
+      </section>
+
+      <section id="scenes" class="section" aria-labelledby="scenes-title">
+        <div class="section-head"><div><span class="section-source">原报告第 16、21、33 页</span><h2 id="scenes-title">客户与应用场景</h2><p>从工序卡点出发，比较现有设备、固定自动化与移动操作方案。</p></div></div>
+        <div id="scene-options" class="options" role="group" aria-label="选择应用场景"></div>
+        <div class="panel scene-panel" id="scene-detail"></div>
+        <div class="callout"><h3>现场记录三项时长</h3><p>累计作业时间汇总各段作业；连续无干预时长记录从开始到人工介入的持续时间；平均故障间隔（MTBF）需要按统一故障定义估算。用班次日志和客户验收标准分别核对。</p><div class="refs" id="scene-method-refs"></div></div>
+      </section>
+
+      <section id="companies" class="section" aria-labelledby="companies-title">
+        <div class="section-head"><div><span class="section-source">原报告第 12–15、18–24 页</span><h2 id="companies-title">产业链与企业比较</h2><p>按部件供应、本体研发及场景部署理解分工，再对照每家企业的商业证据。</p></div></div>
+        <div class="layer-map" id="layer-map" role="group" aria-label="选择产业链环节"></div>
+        <div class="panel layer-panel" id="layer-detail"></div>
+        <div class="panel company-panel">
+          <div class="panel-heading"><div><h3>代表企业</h3><p>勾选最多三家并排对照。</p></div><button type="button" class="button quiet" id="clear-comparison">清空对比</button></div>
+          <div class="filters" id="company-filters"></div>
+          <p class="result-status" id="company-count" aria-live="polite"></p>
+          <div class="company-grid" id="company-items"></div>
+          <p class="result-status selected-count" id="comparison-state" role="status"></p>
+        </div>
+        <div class="panel table-panel compare-panel" id="compare-panel" hidden>
+          <h3>并排比较</h3>
+          <div class="table-scroll" role="region" tabindex="0" aria-label="企业对比表，必要时可横向滚动">
+            <table id="company-comparison"></table>
+          </div>
+        </div>
+      </section>
+
+      <section id="entry" class="section" aria-labelledby="entry-title">
+        <div class="section-head"><div><span class="section-source">新增案例分析 · 参照原报告第 33、36 页</span><h2 id="entry-title">市场进入方案</h2><p>假设一家制造企业具备通用机械加工和基础自动化集成能力。先验证客户需求及能力缺口，再决定是否投入。</p></div></div>
+        <div class="path-grid" id="path-grid"></div>
+        <div class="callout"><h3>小规模验证的推进顺序</h3><p>先问客户是否愿意为带明确公差的样件或可验收的单工位试点付费，再用真实成本和验收结果决定是否复制。候选客户仅用于研究，具体能力、预算和合作意向均待访谈。</p><div class="refs" id="entry-method-refs"></div></div>
+      </section>
+
+      <section id="calculator" class="section" aria-labelledby="calculator-title">
+        <div class="section-head"><div><span class="section-source">新增演示模型</span><h2 id="calculator-title">客户部署回本测算</h2><p>从一个工位算起，观察设备投入、人工替代和年度运营开支如何影响回本时间。</p></div></div>
+        <div class="panel calculator-panel">
+          <div class="panel-heading"><div><h3>部署条件</h3><p>演示假设，可修改。金额单位为万元人民币。</p></div><button type="button" class="button quiet" id="reset-model">重置</button></div>
+          <div class="options" id="scenario-presets" role="group" aria-label="演示假设组"></div>
+          <div class="calculator-grid"><div id="model-fields" class="model-fields"></div><div id="model-result" class="model-result" aria-live="polite" aria-atomic="true"></div></div>
+          <p class="model-note">有效替代比例综合任务适配、利用率和常态人工兜底。已经从有效替代中扣除的原岗工时无需再填。增量人工仅填从部署产生、且尚未扣过的额外支出。简单回本按稳定年度净节省估算。</p>
+          <div class="refs" id="model-refs"></div>
+        </div>
+      </section>
+
+      <section id="evidence" class="section" aria-labelledby="evidence-title">
+        <div class="section-head"><div><span class="section-source">原报告第 4、37–38 页 · 网页新增核验</span><h2 id="evidence-title">证据库与验证计划</h2><p>打开证据可查看页码、日期和使用限制。已核验指已核对机构原文或公司披露。</p></div></div>
+        <div class="panel table-panel">
+          <h3>来源记录</h3>
+          <div id="evidence-filters" class="filters"></div>
+          <p id="evidence-count" class="result-status" aria-live="polite"></p>
+          <div id="evidence-list" class="evidence-list"></div>
+        </div>
+        <div class="section-head compact-head"><div><h3>访谈和待补清单</h3><p>先补足会改变采购或投入决定的信息。</p></div></div>
+        <div class="panel gaps-panel" id="validation-list"></div>
+      </section>
+      <footer class="footer">具身智能商业化观察 <span>行业研究演示材料</span></footer>
+    </main>
+  </div>
+  <dialog id="evidence-dialog" aria-labelledby="drawer-title">
+    <div class="drawer-top"><span>证据详情</span><button type="button" class="button quiet" id="close-evidence" autofocus>关闭</button></div>
+    <div id="drawer-content"></div>
+  </dialog>
+</body>
+</html>
